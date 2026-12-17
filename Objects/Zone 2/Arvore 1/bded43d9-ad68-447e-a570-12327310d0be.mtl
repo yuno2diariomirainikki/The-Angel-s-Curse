@@ -1,0 +1,19 @@
+# File produced by Tripo
+
+newmtl tripo_node_2a83cbd2-2ea7-4c31-8c6a-1ecd0c43cd07_material
+Kd 0.80000001 0.80000001 0.80000001
+Ka 0.00000000 0.00000000 0.00000000
+Ks 0.80000001 0.80000001 0.80000001
+Ke 0.00000000 0.00000000 0.00000000
+Tf 0.00000000 0.00000000 0.00000000
+d 1.00000000
+Ns 25.00000000
+illum 2
+map_Kd bded43d9-ad68-447e-a570-12327310d0be_basecolor.jpg
+map_Kn bded43d9-ad68-447e-a570-12327310d0be_normal.jpg
+norm bded43d9-ad68-447e-a570-12327310d0be_normal.jpg
+map_Bump -bm 1.000000 bded43d9-ad68-447e-a570-12327310d0be_normal.jpg
+bump -bm 1.000000 bded43d9-ad68-447e-a570-12327310d0be_normal.jpg
+map_Pr bded43d9-ad68-447e-a570-12327310d0be_roughness.jpg
+map_Pm bded43d9-ad68-447e-a570-12327310d0be_metallic.jpg
+

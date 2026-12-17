@@ -1,0 +1,11 @@
+newmtl tripo_material_7477de9c_c5e8_4d38_85a5_33887c11e34d
+Kd 1.000000000 1.000000000 1.000000000
+d 1.000000000
+illum 2
+map_Kd Espantalho_basecolor.jpg
+Pr 1.000000000
+Pm 1.000000000
+map_Pr Espantalho_roughness.png
+map_Pm Espantalho_metallic.png
+norm Espantalho_normal.png
+

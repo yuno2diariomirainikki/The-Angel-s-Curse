@@ -1,0 +1,82 @@
+# Blender 5.3.1 MTL File: 'Zone 2.blend'
+# www.blender.org
+
+newmtl Material.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/Textures/Tiles 6.png
+
+newmtl Material.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/Textures/Tiles 10.png
+
+newmtl tripo_node_2a83cbd2-2ea7-4c31-8c6a-1ecd0c43cd07_material
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 1/bded43d9-ad68-447e-a570-12327310d0be_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 1/bded43d9-ad68-447e-a570-12327310d0be_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 1/bded43d9-ad68-447e-a570-12327310d0be_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 1/bded43d9-ad68-447e-a570-12327310d0be_normal.jpg
+
+newmtl tripo_node_7b125018-5fe4-49a7-8406-f8aac575a948_material
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Container/aaa83a42-3045-4f65-94f5-d8d7ab00e220_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Container/aaa83a42-3045-4f65-94f5-d8d7ab00e220_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Container/aaa83a42-3045-4f65-94f5-d8d7ab00e220_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Container/aaa83a42-3045-4f65-94f5-d8d7ab00e220_normal.jpg
+
+newmtl tripo_node_8f713d9a-cebc-4e42-8f7c-b451d6d9846c_material
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Cabana/2886301c-4340-4661-9f12-fb472aca7828_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Cabana/2886301c-4340-4661-9f12-fb472aca7828_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Cabana/2886301c-4340-4661-9f12-fb472aca7828_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Cabana/2886301c-4340-4661-9f12-fb472aca7828_normal.jpg
+
+newmtl tripo_node_a966b0f7-9c08-42f8-92b3-52159c83e89d_material
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 3/10fba7ce-18c4-4967-9fbc-9e611bbf24a3_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 3/10fba7ce-18c4-4967-9fbc-9e611bbf24a3_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 3/10fba7ce-18c4-4967-9fbc-9e611bbf24a3_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 3/10fba7ce-18c4-4967-9fbc-9e611bbf24a3_normal.jpg
+
+newmtl tripo_node_ca083708-d745-4f21-8e68-c0b627f138aa_material
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 2/f33523d0-8c51-4f7a-ba71-b462749149d5_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 2/f33523d0-8c51-4f7a-ba71-b462749149d5_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 2/f33523d0-8c51-4f7a-ba71-b462749149d5_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Zone 2/Arvore 2/f33523d0-8c51-4f7a-ba71-b462749149d5_normal.jpg

@@ -1,0 +1,11 @@
+newmtl tripo_material_c61f8b3f_31f3_4c9c_b3e7_1c1f56e39c66
+Kd 1.000000000 1.000000000 1.000000000
+d 1.000000000
+illum 2
+map_Kd Carro_quebrado_basecolor.jpg
+Pr 1.000000000
+Pm 1.000000000
+map_Pr Carro_quebrado_roughness.png
+map_Pm Carro_quebrado_metallic.png
+norm Carro_quebrado_normal.png
+

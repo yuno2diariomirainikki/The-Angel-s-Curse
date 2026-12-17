@@ -1,0 +1,11 @@
+newmtl tripo_node_50310430_2b35_4742_abf0_a24baf6f628e_material
+Kd 1.000000000 1.000000000 1.000000000
+d 1.000000000
+illum 2
+map_Kd Arvore_1_basecolor.jpg
+Pr 1.000000000
+Pm 1.000000000
+map_Pr Arvore_1_roughness.png
+map_Pm Arvore_1_metallic.png
+norm Arvore_1_normal.jpg
+

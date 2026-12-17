@@ -1,0 +1,824 @@
+# Blender 5.3.1 MTL File: 'Zone 1 v2.blend'
+# www.blender.org
+
+newmtl Material.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Tiles 2.png
+
+newmtl Material.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Tiles 6.png
+
+newmtl Material.004
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Tiles 5.png
+
+newmtl Material.005
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Tiles 9.png
+
+newmtl Material.007
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Tile 7.png
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.001
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.002
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.003
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.004
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.005
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.006
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.007
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.008
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.009
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.010
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.011
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.012
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.013
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.014
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.015
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.016
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.017
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.018
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.019
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.020
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.021
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.022
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.023
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.024
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.025
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.026
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.027
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.028
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.029
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.030
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.031
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.032
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.033
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.035
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.036
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.037
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.038
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.039
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.040
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.041
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.042
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl bf0782dc_d4bd_43c8_a288_d2ea5ccb8c96.043
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Vaso/2807fc7c-eea4-4745-b2cd-885f5e0ba632_basecolor.jpg
+
+newmtl tripo_80cc08f6_3fd1_4d37_a718_7d6bf71f19c1.001
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Armario/7c295dc2-7c37-4cdd-9004-e01a514bfe71_basecolor.jpg
+
+newmtl tripo_80cc08f6_3fd1_4d37_a718_7d6bf71f19c1.002
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Armario/7c295dc2-7c37-4cdd-9004-e01a514bfe71_basecolor.jpg
+
+newmtl tripo_80cc08f6_3fd1_4d37_a718_7d6bf71f19c1.003
+Ns 0.999999
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Armario/7c295dc2-7c37-4cdd-9004-e01a514bfe71_basecolor.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.001
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.002
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.003
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.004
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.005
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.006
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.007
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.008
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.009
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.010
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.011
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.012
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.013
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.014
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_5370bc45-cc6d-4f34-904f-c235c92a0dd4_material.015
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Estante/2315438c-a86b-4c96-948f-d748eda5e439_normal.jpg
+
+newmtl tripo_node_562bad96-7be1-49cb-a867-f99ea84b78e0_material
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Mesa/a1a986d7-285a-4048-b6b4-bcb1c1eb10ea_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Mesa/a1a986d7-285a-4048-b6b4-bcb1c1eb10ea_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Mesa/a1a986d7-285a-4048-b6b4-bcb1c1eb10ea_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Mesa/a1a986d7-285a-4048-b6b4-bcb1c1eb10ea_normal.jpg
+
+newmtl tripo_node_562bad96-7be1-49cb-a867-f99ea84b78e0_material.001
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Mesa/a1a986d7-285a-4048-b6b4-bcb1c1eb10ea_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Mesa/a1a986d7-285a-4048-b6b4-bcb1c1eb10ea_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Mesa/a1a986d7-285a-4048-b6b4-bcb1c1eb10ea_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/Mesa/a1a986d7-285a-4048-b6b4-bcb1c1eb10ea_normal.jpg
+
+newmtl tripo_node_c62ed920-dd8e-443c-b1b7-d50467bde168_material
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_normal.jpg
+
+newmtl tripo_node_c62ed920-dd8e-443c-b1b7-d50467bde168_material.001
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_normal.jpg
+
+newmtl tripo_node_c62ed920-dd8e-443c-b1b7-d50467bde168_material.002
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_normal.jpg
+
+newmtl tripo_node_c62ed920-dd8e-443c-b1b7-d50467bde168_material.003
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_normal.jpg
+
+newmtl tripo_node_c62ed920-dd8e-443c-b1b7-d50467bde168_material.004
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_normal.jpg
+
+newmtl tripo_node_c62ed920-dd8e-443c-b1b7-d50467bde168_material.005
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_normal.jpg
+
+newmtl tripo_node_c62ed920-dd8e-443c-b1b7-d50467bde168_material.006
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_normal.jpg
+
+newmtl tripo_node_c62ed920-dd8e-443c-b1b7-d50467bde168_material.007
+Ka 1.000000 1.000000 1.000000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_basecolor.jpg
+map_Ns C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_roughness.jpg
+map_refl C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_metallic.jpg
+map_Bump -bm 1.000000 C:/Users/geyso/OneDrive/Desktop/Todos os arquivos/Games/Blue Multiverse games/Models 3d/The Angel's Curse/Objects/cadeira/0c0d3397-9008-4240-8c4b-7444871f75ec_normal.jpg
